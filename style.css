@@ -191,6 +191,51 @@ body {
   border-radius: 50%;
 }
 
+/* オーブのフェードイン：ページを開くと、玉が1つずつふわっと現れる */
+@keyframes orb-fade-in {
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+  to {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+}
+@keyframes ring-fade-in {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+.orb {
+  animation: orb-fade-in 1.6s ease-out both;
+}
+.orb-coral {
+  animation-delay: 0.1s;
+}
+.orb-violet {
+  animation-delay: 0.4s;
+}
+.orb-blue {
+  animation-delay: 0.7s;
+}
+.orb-ring {
+  animation: ring-fade-in 1.4s ease-out 1.1s both;
+}
+
+/* 「動きを減らす」設定の人には、アニメーションなしで表示する */
+@media (prefers-reduced-motion: reduce) {
+  .orb,
+  .orb-ring {
+    animation: none;
+  }
+}
+
 /* =========================================================
    ヘッダー
    ========================================================= */
