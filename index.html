@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Usuki — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500&family=Noto+Sans+JP:wght@400;500&family=Roboto+Mono:wght@400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page">
+      <!-- ぼかした3色の玉と細い円 -->
+      <div class="orbs" aria-hidden="true">
+        <div class="orbs-inner">
+          <div class="orb orb-coral"></div>
+          <div class="orb orb-violet"></div>
+          <div class="orb orb-blue"></div>
+          <div class="orb-ring"></div>
+        </div>
+      </div>
+
+      <!-- ヘッダー -->
+      <header class="header">
+        <a href="#top" class="text-nav">Usuki</a>
+        <nav>
+          <ul class="nav-list text-nav">
+            <li><a href="#service">Service</a></li>
+            <li><a href="#works">Works</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- メインビジュアル -->
+      <section id="top" class="hero">
+        <div class="hero-body">
+          <p class="text-caps text-muted">FRONT-END / WEB CREATOR</p>
+          <h1 class="text-heading hero-title">Code that moves<br />like a dance</h1>
+          <p class="hero-message">
+            ダンスで磨いた表現力を、動きのあるWebに。<br />
+            見ていて楽しい、触れたくなるUIをつくります。
+          </p>
+        </div>
+        <div class="hero-footer">
+          <a href="#service" class="text-caps">SCROLL ↓</a>
+          <p class="status text-caps">OPEN TO WORK - 2027</p>
+        </div>
+      </section>
+
+      <!-- すりガラスのシート -->
+      <main class="glass-sheet">
+        <!-- Service -->
+        <section id="service" class="section service">
+          <div class="section-title">
+            <p class="text-caps text-muted">(01) SERVICE</p>
+            <h2 class="text-heading">Service</h2>
+          </div>
+          <div class="service-list">
+            <div class="service-card">
+              <div class="service-icon"><img src="images/icon-ui.png" alt="" /></div>
+              <h3 class="text-nav">UI Design</h3>
+              <p class="text-body text-muted">見る人が迷わず、触れて楽しい画面をFigmaで設計します。</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><img src="images/icon-web.png" alt="" /></div>
+              <h3 class="text-nav">Web Development</h3>
+              <p class="text-body text-muted">HTML/CSS・JavaScript・Reactで、動きのあるサイトやアプリを作ります。</p>
+            </div>
+            <div class="service-card">
+              <div class="service-icon"><img src="images/icon-direction.png" alt="" /></div>
+              <h3 class="text-nav">Collaboration</h3>
+              <p class="text-body text-muted">海外で培った英語と信頼関係づくりを活かして、チームと一緒に進めます。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- Works -->
+        <section id="works" class="section works">
+          <div class="works-head">
+            <div class="section-title">
+              <p class="text-caps text-muted">(02) SELECTED WORKS</p>
+              <h2 class="text-heading">Works</h2>
+            </div>
+            <a href="#contact" class="arrow-button text-nav">Contact me <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="works-body">
+            <div class="works-bar">
+              <!-- 絞り込みボタンは script.js で作ります -->
+              <div class="filter" id="filter"></div>
+              <p class="text-caps text-muted" id="works-count"></p>
+            </div>
+            <!-- 作品カードは script.js で作ります -->
+            <div class="works-grid" id="works-grid"></div>
+          </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="section about">
+          <div class="about-title">
+            <div class="section-title">
+              <p class="text-caps text-muted">(03) ABOUT</p>
+              <h2 class="text-heading">About</h2>
+            </div>
+          </div>
+          <div class="about-body">
+            <p class="text-lead">
+              幼い頃からダンスを続け、世界大会での優勝や、海外での審査員・インストラクターを経験してきました。今は職業訓練校でWeb制作を学び、HTML/CSS・JavaScript・Reactで、動きのある楽しいWebを作っています。目標から逆算して練習を積み重ねる力を、コードでも活かしています。
+            </p>
+            <ul class="chips">
+              <li class="chip text-nav">HTML/CSS</li>
+              <li class="chip text-nav">JavaScript</li>
+              <li class="chip text-nav">React</li>
+              <li class="chip text-nav">GSAP</li>
+              <li class="chip text-nav">Figma</li>
+              <li class="chip chip-outline text-nav">TypeScript</li>
+              <li class="chip chip-outline text-nav">Tailwind CSS</li>
+              <li class="chip chip-outline text-nav">SQL</li>
+            </ul>
+            <dl class="profile">
+              <div class="profile-item">
+                <dt class="text-caps text-muted">BACKGROUND</dt>
+                <dd class="text-body">ダンサー → Web制作</dd>
+              </div>
+              <div class="profile-item">
+                <dt class="text-caps text-muted">AWARDS</dt>
+                <dd class="text-body">ダンス世界大会 2年連続優勝</dd>
+              </div>
+              <div class="profile-item">
+                <dt class="text-caps text-muted">LANGUAGE</dt>
+                <dd class="text-body">日本語・English</dd>
+              </div>
+            </dl>
+          </div>
+        </section>
+      </main>
+
+      <!-- 黒いシート：Contact とフッター -->
+      <div class="inverse-sheet">
+        <section id="contact" class="section contact">
+          <p class="text-caps contact-label">(04) CONTACT</p>
+          <h2 class="text-heading contact-title">Let’s build something fun together.</h2>
+          <p class="text-lead contact-text">お仕事のご依頼やご相談は、メールからお気軽にどうぞ。</p>
+          <div class="contact-action">
+            <!-- メールアドレスは自分のものに書きかえてください（2か所） -->
+            <a href="mailto:hello@example.com" class="text-title contact-mail">hello@example.com</a>
+            <a href="mailto:hello@example.com" class="arrow-button arrow-button-inverse text-nav">
+              Send a message <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </section>
+
+        <footer class="footer text-caps">
+          <p>© 2026 USUKI</p>
+          <ul class="social">
+            <!-- href を自分のアカウントのURLに書きかえてください -->
+            <li><a href="#">INSTAGRAM</a></li>
+            <li><a href="#">GITHUB</a></li>
+          </ul>
+        </footer>
+      </div>
+    </div>
+
+    <!-- 作品の詳細ウィンドウ（script.js で中身を入れて表示します） -->
+    <div class="modal" id="modal" hidden>
+      <div class="modal-panel" id="modal-panel">
+        <div class="thumbnail modal-thumbnail"><div class="thumbnail-screen" id="modal-screen"></div></div>
+        <div class="modal-info">
+          <div class="modal-head">
+            <p class="text-caps text-muted" id="modal-meta"></p>
+            <button type="button" class="close-button text-nav" id="modal-close" aria-label="閉じる">✕</button>
+          </div>
+          <div class="modal-title-block">
+            <h3 class="text-title" id="modal-title"></h3>
+            <p class="text-body" id="modal-description"></p>
+          </div>
+          <div class="modal-meta-list">
+            <div class="modal-meta-item">
+              <p class="text-caps text-muted">ROLE</p>
+              <p class="text-body" id="modal-role"></p>
+            </div>
+            <div class="modal-meta-item">
+              <p class="text-caps text-muted">TOOLS</p>
+              <ul class="chips chips-small" id="modal-tools"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
