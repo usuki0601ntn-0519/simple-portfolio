@@ -538,7 +538,7 @@ body {
 .profile {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 40px;
+  gap: 134px;
 }
 .profile-item {
   display: flex;
